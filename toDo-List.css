@@ -33,9 +33,15 @@ body {
   align-items: center;
 }
 
-.input-flexbox {
-  display: flex;
-  flex-direction: row;
+.input-grid {
+  display: grid;
+  grid-template-columns: 415px 100px 100px 100px;
+}
+
+.todo-grid {
+  display: grid;
+  grid-template-columns: 415px 100px 100px 100px;
+  margin-left: 25px;
 }
 
 .list-name {
@@ -52,5 +58,13 @@ body {
 input::placeholder {
   color: gray;
   font-size: 14px;
-  
+}
+.add-button {
+  background-color: green;
+  color: white;
+  margin-left: 20px;
+}
+.delete-button {
+  background-color: red;
+  color:white;
 }
