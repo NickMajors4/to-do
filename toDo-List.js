@@ -1,23 +1,40 @@
-const todoList=[{}];
+const todoList=[];
+
+
+document.querySelector('.add-button-js').addEventListener('click', () => {
+  addToList();
+});
+
+renderTodoList();
 
 function renderTodoList() {
   let todoListHtml = '';
   todoList.forEach((todoObject) => {
-    const {name, date, time} = todoListObject;
+    const {name, date, time} = todoObject;
     const html = `
-      <ul class="bullet-points">
-        <li>${name}<li>
-        <li>${date}<li>
-        <li>${time}<li>
-      <ul>
+      <div>${name}</div>
+      <div>${date}</div>
+      <div>${time}</div>
+
       <button class="delete-button-js delete-button">
         Delete
-      <button>
+      </button>
     `
-    document.querySelector('.toDo-List-js')
-    .innerHTML = todoListHtml;
+    todoListHtml += html;
   });
+  document.querySelector('.toDo-List-js')
+  .innerHTML = todoListHtml;
+  
+
+  document.querySelectorAll('.delete-button-js').forEach((deleteButton, index) => {
+    deleteButton.addEventListener('click', () => {
+      todoList.splice(index, 1);
+      renderTodoList();
+    })
+  });
+  
 }
+
 
 function addToList() {
   const listName = document.querySelector('.list-input-js');
@@ -35,5 +52,8 @@ function addToList() {
     time
   });
 
-  
+  listName.value = '';
+  listDate.value = '';
+  listTime.value = '';
+  renderTodoList();
 }
