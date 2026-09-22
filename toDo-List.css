@@ -1,7 +1,6 @@
 body {
   margin: 0;
   font-family: Arial;
-
 }
 
 .header-container {
@@ -23,3 +22,10 @@ body {
   margin-bottom: 5px;
 }
 
+.list-display {
+  display: flex;
+  flex-direction: row;
+  margin-left: 10px ;
+} 
+
+ 
