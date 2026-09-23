@@ -25,6 +25,7 @@ body {
   display: grid;
   grid-template-columns: 300px 100px;
   grid-column-gap: 10px;
+  margin-bottom: 35px;
 }
 .input-button {
   border: 1px solid gray;
@@ -42,7 +43,13 @@ body {
 .list-display {
   margin-left: 35px;
   display: grid;
-  grid-template-columns: 300px 100px;
+  grid-template-columns: 20px 270.5px 100px;
   grid-column-gap: 10px;
+  grid-row-gap: 15px;
 } 
+
+.delete-button {
+  border: 1px solid gray;
+  border-radius: 16px;
+}
 
