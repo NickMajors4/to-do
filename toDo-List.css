@@ -21,11 +21,28 @@ body {
 .input-title {
   margin-bottom: 5px;
 }
+.input-container {
+  display: grid;
+  grid-template-columns: 300px 100px;
+  grid-column-gap: 10px;
+}
+.input-button {
+  border: 1px solid gray;
+  border-radius: 16px;
+  font-size: 14px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+}
+.enter-button {
+  border: 1px solid gray;
+  border-radius: 16px;
+}
 
 .list-display {
-  display: flex;
-  flex-direction: row;
-  margin-left: 10px ;
+  margin-left: 35px;
+  display: grid;
+  grid-template-columns: 300px 100px;
+  grid-column-gap: 10px;
 } 
 
- 

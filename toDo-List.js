@@ -17,7 +17,6 @@ function displayList() {
   document.querySelector('.list-display').innerHTML = list;
 }
 
-
 function addToList () {
   const inputText = document.querySelector('.input-js');
   const name = inputText.value;
