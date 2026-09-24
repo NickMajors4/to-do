@@ -53,3 +53,7 @@ body {
   border-radius: 16px;
 }
 
+.completed {
+  text-decoration: line-through;
+}
+
